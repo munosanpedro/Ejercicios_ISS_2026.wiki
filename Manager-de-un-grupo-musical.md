@@ -1,6 +1,11 @@
+Codigo en 
 Sprint Review
 [Explicaciones_Sprint_Reviews_Kpop.docx](https://github.com/user-attachments/files/34302699/Explicaciones_Sprint_Reviews_Kpop.docx)
 PSP – Estimación Manager Grupo Musical
+[PSP_0_Registro_de_tiempos_Jean.docx](https://github.com/user-attachments/files/34304111/PSP_0_Registro_de_tiempos_Jean.docx)
+[PSP_0_Registro_de_tiempos_Mike.docx](https://github.com/user-attachments/files/34304112/PSP_0_Registro_de_tiempos_Mike.docx)
+[PSP_0_Registro_de_tiempos_Oswaldo.docx](https://github.com/user-attachments/files/34304113/PSP_0_Registro_de_tiempos_Oswaldo.docx)
+
 1. Diagramas de flujo
 
 En esta sección se presentan los diagramas de flujo correspondientes a las principales funciones del sistema PSP – Estimación Manager Grupo Musical. Cada diagrama representa gráficamente la lógica y el funcionamiento de las operaciones implementadas.
@@ -89,7 +94,8 @@ En este apartado se presenta el tablero Kanban utilizado durante el desarrollo d
 
 Evidencia del tablero Kanban:
 
-Pendiente de agregar imagen.
+[Tablero Kanban - Grupo Idol.pdf](https://github.com/user-attachments/files/34304122/Tablero.Kanban.-.Grupo.Idol.pdf)
+
 
 4. Resumen
 
