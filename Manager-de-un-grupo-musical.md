@@ -1,4 +1,5 @@
 Sprint Review
+[Explicaciones_Sprint_Reviews_Kpop.docx](https://github.com/user-attachments/files/34302699/Explicaciones_Sprint_Reviews_Kpop.docx)
 PSP – Estimación Manager Grupo Musical
 1. Diagramas de flujo
 
