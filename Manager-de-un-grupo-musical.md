@@ -1,6 +1,6 @@
-Codigo en 
+Codigo en https://github.com/munosanpedro/Ejercicios_ISS_2026/blob/main/ejercicios/grupo%20musical/manager_grupo_musical.c
 Sprint Review
-[Explicaciones_Sprint_Reviews_Kpop.docx](https://github.com/user-attachments/files/34302699/Explicaciones_Sprint_Reviews_Kpop.docx)
+[Explicaciones_Sprint_Reviews_Kpop.docx](https://github.com/user-attachments/files/34302699/Explicaciones_Sprint_Reviews_Kpop.docx).
 PSP – Estimación Manager Grupo Musical
 [PSP_0_Registro_de_tiempos_Jean.docx](https://github.com/user-attachments/files/34304111/PSP_0_Registro_de_tiempos_Jean.docx)
 [PSP_0_Registro_de_tiempos_Mike.docx](https://github.com/user-attachments/files/34304112/PSP_0_Registro_de_tiempos_Mike.docx)
