@@ -1,9 +1,12 @@
 # Diagramas de flujo - Control de Aduanas Intergalácticas
 Kanban
 [Kanban_Aduanas_Intergalacticas.pdf](https://github.com/user-attachments/files/35443611/Kanban_Aduanas_Intergalacticas.pdf)
+PSP 3 integrantes
 [PSP0_Aduanas_Intergalacticas.pdf](https://github.com/user-attachments/files/35443866/PSP0_Aduanas_Intergalacticas.pdf)
-
+Codigo: https://github.com/munosanpedro/Ejercicios_ISS_2026/tree/f1067025105bfec7a3b889b7acc9222cb859cf14/proyectos/audanas-intergalacticas
 **Autor:** Muñoz San Pedro Jean Jobsaid
+           Miguel Angel Arenas Calvillo
+           Lira Espinoza Oswaldo Aldahir
 
 ## Índice
 
