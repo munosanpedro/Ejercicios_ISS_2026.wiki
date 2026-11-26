@@ -1,6 +1,7 @@
 # Diagramas de flujo - Control de Aduanas Intergalácticas
 Kanban
 [Kanban_Aduanas_Intergalacticas.pdf](https://github.com/user-attachments/files/35443611/Kanban_Aduanas_Intergalacticas.pdf)
+[PSP0_Aduanas_Intergalacticas.pdf](https://github.com/user-attachments/files/35443866/PSP0_Aduanas_Intergalacticas.pdf)
 
 **Autor:** Muñoz San Pedro Jean Jobsaid
 
